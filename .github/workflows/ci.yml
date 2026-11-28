@@ -9,6 +9,11 @@ on:
 permissions:
   contents: read
 
+# deno.lock must not depend on package.json (which only serves the Node.js/Bun test runs):
+# Dependabot regenerates deno.lock from deno.json alone. See CLAUDE.md.
+env:
+  DENO_NO_PACKAGE_JSON: '1'
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -20,7 +25,7 @@ jobs:
       - name: Setup Deno
         uses: denoland/setup-deno@v2.0.5
         with:
-          deno-version: v2.9.6
+          deno-version: v2.9.8
 
       - name: Verify formatting
         run: deno fmt --check
@@ -53,7 +58,7 @@ jobs:
         if: matrix.runtime == 'deno'
         uses: denoland/setup-deno@v2.0.5
         with:
-          deno-version: v2.9.6
+          deno-version: v2.9.8
 
       - name: Setup Node.js
         if: startsWith(matrix.runtime, 'node')

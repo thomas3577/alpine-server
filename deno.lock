@@ -1,14 +1,14 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@hono/hono@^4.13.16": "4.13.16",
+    "jsr:@hono/hono@^4.13.22": "4.13.23",
     "jsr:@std/fmt@^1.0.10": "1.0.10",
     "npm:@hono/node-server@^2.1.6": "2.1.6_hono@4.13.16",
     "npm:linkedom@~0.18.15": "0.18.15"
   },
   "jsr": {
-    "@hono/hono@4.13.16": {
-      "integrity": "e211ca7541bcbe3a835ec425cb428787f116b54fdc1fe8037077d4531f46c93e"
+    "@hono/hono@4.13.23": {
+      "integrity": "07b50af9a099d01bb8703d1f8c39793ab80952199d5b7c4477e95580efe2eb14"
     },
     "@std/fmt@1.0.10": {
       "integrity": "90dfba288802ac6de82fb31d0917eb9e4450b9925b954d5e51fc29ac07419db5"
@@ -136,7 +136,7 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@hono/hono@^4.13.16",
+      "jsr:@hono/hono@^4.13.22",
       "jsr:@std/fmt@^1.0.10",
       "npm:@hono/node-server@^2.1.6",
       "npm:linkedom@~0.18.15"

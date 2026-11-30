@@ -1,7 +1,7 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@hono/hono@^4.13.22": "4.13.23",
+    "jsr:@hono/hono@^4.13.23": "4.13.23",
     "jsr:@std/fmt@^1.0.10": "1.0.10",
     "npm:@hono/node-server@^2.1.11": "2.1.11_hono@4.13.23",
     "npm:linkedom@~0.18.15": "0.18.15"
@@ -136,7 +136,7 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@hono/hono@^4.13.22",
+      "jsr:@hono/hono@^4.13.23",
       "jsr:@std/fmt@^1.0.10",
       "npm:@hono/node-server@^2.1.11",
       "npm:linkedom@~0.18.15"
